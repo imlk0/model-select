@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "verified_catalog": true,
-  "updated_at": "2026-11-30T00:26:12.192798+00:00",
+  "updated_at": "2026-12-01T08:34:56.960419+00:00",
   "region": "华北2（北京）",
   "currency": "CNY",
   "price_unit": "per 1M tokens",
@@ -70,12 +70,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 61.1,
+        "tokens_per_second": 61.87,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "cache"
       ],
@@ -86,13 +85,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax-M2.5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "12adec16-19fe-4d92-aeff-5ef3eb7e780a",
           "aa_slug": "minimax-m2-5",
           "aa_name": "MiniMax-M2.5",
@@ -185,7 +184,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax/MiniMax-M2.1",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -277,7 +276,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax/MiniMax-M2.5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -369,7 +368,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax/MiniMax-M2.7",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -461,7 +460,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax/MiniMax-M3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -553,7 +552,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "MiniMax/MiniMax-M3.1-Flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -646,7 +645,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "Xing/Xing4.1-Preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -740,7 +739,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -834,7 +833,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5.1",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -928,7 +927,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5.2",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1022,7 +1021,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5.3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1116,7 +1115,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5.3-Flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1210,7 +1209,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "ZHIPU/GLM-5.3-FlashX",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1303,7 +1302,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "antdigital/Ling-3.1-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1378,7 +1377,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "decision-model",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1453,7 +1452,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "decision-model-preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -1501,9 +1500,7 @@
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
-      "features": [
-        "model-experience"
-      ],
+      "features": [],
       "sources": [
         "Bailian",
         "Artificial Analysis"
@@ -1511,13 +1508,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-r1-distill-qwen-1.5b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "444cdb1e-bab8-42cd-938c-b2d7a93e2da1",
           "aa_slug": "deepseek-r1-distill-qwen-1-5b",
           "aa_name": "DeepSeek R1 Distill Qwen 1.5B",
@@ -1624,14 +1621,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 153.73,
+        "tokens_per_second": 151.02,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "web-search",
         "structured-outputs"
       ],
@@ -1642,13 +1638,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-v4-flash-0731",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "fe4c0848-e284-4e52-a79d-cdc28392f1a9",
           "aa_slug": "deepseek-v4-flash",
           "aa_name": "DeepSeek V4 Flash 0731 (Max)",
@@ -1727,14 +1723,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 82.26,
+        "tokens_per_second": 76.16,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "web-search",
         "structured-outputs"
       ],
@@ -1745,13 +1740,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-v4-pro",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "83173329-c09a-41f1-a028-a282a5f908d7",
           "aa_slug": "deepseek-v4-pro",
           "aa_name": "DeepSeek V4 Pro 0813 (Max)",
@@ -1856,14 +1851,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 82.26,
+        "tokens_per_second": 76.16,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs",
         "web-search"
       ],
@@ -1874,13 +1868,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-v4-pro-0813",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "83173329-c09a-41f1-a028-a282a5f908d7",
           "aa_slug": "deepseek-v4-pro",
           "aa_name": "DeepSeek V4 Pro 0813 (Max)",
@@ -1985,7 +1979,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 232.39,
+        "tokens_per_second": 228.06,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -2002,13 +1996,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-v4.1-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "dbe7c625-3100-4463-b479-a228c41f75dd",
           "aa_slug": "deepseek-v4-1-flash",
           "aa_name": "DeepSeek V4.1 Flash (Max)",
@@ -2114,7 +2108,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 190.0,
+        "tokens_per_second": 178.02,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -2131,13 +2125,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "deepseek-v4.1-flash-1017",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
           "aa_slug": "deepseek-v4-1-flash-1017",
           "aa_name": "DeepSeek V4.1 Flash 1017 (Max)",
@@ -2241,12 +2235,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 66.85,
+        "tokens_per_second": 75.57,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "cache"
       ],
@@ -2257,13 +2250,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "40663ad2-b218-471e-bdd4-a1e0c2360e2b",
           "aa_slug": "glm-5",
           "aa_name": "GLM-5 (Reasoning)",
@@ -2396,14 +2389,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 80.87,
+        "tokens_per_second": 81.05,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs"
       ],
       "sources": [
@@ -2413,13 +2405,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5.1",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "5aa1c578-af76-4b91-8699-cdd43582b3af",
           "aa_slug": "glm-5-1",
           "aa_name": "GLM-5.1 (Reasoning)",
@@ -2498,14 +2490,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 71.95,
+        "tokens_per_second": 70.14,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs"
       ],
       "sources": [
@@ -2515,13 +2506,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5.2",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "f7a4ea75-e548-4069-80d4-9be8bc7c009b",
           "aa_slug": "glm-5-2",
           "aa_name": "GLM-5.2 (Max)",
@@ -2618,13 +2609,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5.2-fast-preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "f7a4ea75-e548-4069-80d4-9be8bc7c009b",
           "aa_slug": "glm-5-2",
           "aa_name": "GLM-5.2 (Max)",
@@ -2705,14 +2696,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 85.63,
+        "tokens_per_second": 85.43,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs"
       ],
       "sources": [
@@ -2722,13 +2712,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5.3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "cd684ea4-b475-4269-b001-d469d06d8a7a",
           "aa_slug": "glm-5-3",
           "aa_name": "GLM-5.3 (Max)",
@@ -2813,7 +2803,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs"
       ],
       "sources": [
@@ -2823,13 +2812,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "glm-5.3-prime",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "cd684ea4-b475-4269-b001-d469d06d8a7a",
           "aa_slug": "glm-5-3",
           "aa_name": "GLM-5.3 (Max)",
@@ -2923,12 +2912,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 76.51,
+        "tokens_per_second": 70.04,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "cache"
       ],
@@ -2939,13 +2927,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k2.5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "a550ffca-f89e-4381-ade6-a85dc6a1fb4c",
           "aa_slug": "kimi-k2-5",
           "aa_name": "Kimi K2.5 (Reasoning)",
@@ -3038,14 +3026,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 42.28,
+        "tokens_per_second": 41.09,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
-        "function-calling",
-        "model-experience"
+        "function-calling"
       ],
       "sources": [
         "Bailian",
@@ -3054,13 +3041,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k2.6",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "0de67206-4d36-4d10-b8f6-cf37fa747a03",
           "aa_slug": "kimi-k2-6",
           "aa_name": "Kimi K2.6 (Reasoning)",
@@ -3153,14 +3140,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 95.27,
+        "tokens_per_second": 94.83,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs",
         "web-search",
         "prefix-completion"
@@ -3172,13 +3158,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k2.7-code",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "8d0cb231-7303-452c-9923-a9620b948475",
           "aa_slug": "kimi-k2-7-code",
           "aa_name": "Kimi K2.7 Code",
@@ -3264,7 +3250,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -3276,13 +3261,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "f7d2fc3e-1f7b-405f-818c-07952a4af78f",
           "aa_slug": "kimi-k3",
           "aa_name": "Kimi K3 (Max)",
@@ -3329,6 +3314,27 @@
                 "price_unit": "每百万tokens",
                 "price_name": "输入（缓存命中）",
                 "time_band": "standard"
+              },
+              {
+                "type": "input_token_cache_creation_5m",
+                "price": "13",
+                "price_unit": "每百万tokens",
+                "price_name": "5分钟显式缓存创建",
+                "time_band": "standard"
+              },
+              {
+                "type": "input_token_cache_creation_1h",
+                "price": "26",
+                "price_unit": "每百万tokens",
+                "price_name": "1小时显式缓存创建",
+                "time_band": "standard"
+              },
+              {
+                "type": "input_token_cache_read",
+                "price": "1.3",
+                "price_unit": "每百万tokens",
+                "price_name": "显式缓存命中",
+                "time_band": "standard"
               }
             ],
             "range_name": "Default"
@@ -3361,14 +3367,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 31.84,
+        "tokens_per_second": 30.77,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "structured-outputs",
         "web-search"
       ],
@@ -3379,13 +3384,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k3.1-pro",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
           "aa_slug": "kimi-k3-1-pro",
           "aa_name": "Kimi K3.1 Pro",
@@ -3480,13 +3485,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi-k3.1-pro-prime",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
           "aa_slug": "kimi-k3-1-pro",
           "aa_name": "Kimi K3.1 Pro",
@@ -3582,7 +3587,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k2.6",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -3676,7 +3681,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k2.7-code",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -3770,7 +3775,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k2.7-code-highspeed",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -3864,7 +3869,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k2.8-preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -3958,7 +3963,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4052,7 +4057,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k3.1-pro",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4146,7 +4151,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "kimi/kimi-k3.1-pro-highspeed",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4228,7 +4233,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-deep-research",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4310,7 +4315,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-deep-research-2025-12-15",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4416,7 +4421,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-doc-turbo",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4677,7 +4682,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -4691,7 +4695,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4805,7 +4809,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -4817,7 +4820,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-flash-2025-07-28",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4900,7 +4903,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "cache",
         "web-search",
         "structured-outputs"
@@ -4911,7 +4913,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-flash-character",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -4994,7 +4996,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "cache"
       ],
       "sources": [
@@ -5003,7 +5004,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-flash-character-2026-02-26",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5092,16 +5093,14 @@
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
-      "features": [
-        "model-experience"
-      ],
+      "features": [],
       "sources": [
         "Bailian"
       ],
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-long",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5198,7 +5197,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -5212,7 +5210,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-max",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5287,16 +5285,14 @@
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
-      "features": [
-        "model-experience"
-      ],
+      "features": [],
       "sources": [
         "Bailian"
       ],
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-mt-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5371,16 +5367,14 @@
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
-      "features": [
-        "model-experience"
-      ],
+      "features": [],
       "sources": [
         "Bailian"
       ],
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-mt-lite",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5455,16 +5449,14 @@
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
-      "features": [
-        "model-experience"
-      ],
+      "features": [],
       "sources": [
         "Bailian"
       ],
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-mt-plus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -5920,7 +5912,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -5934,7 +5925,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6010,7 +6001,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "prefix-completion"
@@ -6021,7 +6011,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-2025-01-25",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6117,7 +6107,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "prefix-completion"
@@ -6128,7 +6117,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-2025-04-28",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6224,7 +6213,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -6236,7 +6224,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-2025-07-14",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6398,7 +6386,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -6410,7 +6397,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-2025-12-01",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6507,7 +6494,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "web-search",
         "cache",
         "structured-outputs"
@@ -6518,7 +6504,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-character",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6764,7 +6750,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -6777,7 +6762,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen-plus-latest",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -6994,7 +6979,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "cache"
       ],
@@ -7004,7 +6988,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3-coder-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -7137,7 +7121,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling"
       ],
       "sources": [
@@ -7146,7 +7129,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3-coder-flash-2025-07-28",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -7236,12 +7219,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 132.09,
+        "tokens_per_second": 126.97,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -7254,13 +7236,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-122b-a10b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "2236df45-0699-40d1-b5cc-69ee345d2257",
           "aa_slug": "qwen3-5-122b-a10b",
           "aa_name": "Qwen3.5 122B A10B (Reasoning)",
@@ -7351,17 +7333,15 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 23.42,
+        "tokens_per_second": 23.6,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
-        "prefix-completion",
-        "fine-tuning"
+        "prefix-completion"
       ],
       "sources": [
         "Bailian",
@@ -7370,13 +7350,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-27b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "169e47f5-3d4d-4ad4-8f8b-ab46f0c73f67",
           "aa_slug": "qwen3-5-27b",
           "aa_name": "Qwen3.5 27B (Reasoning)",
@@ -7467,12 +7447,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 154.13,
+        "tokens_per_second": 151.91,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -7485,13 +7464,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-35b-a3b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "46d8315e-1630-463f-ab62-84185fa0faab",
           "aa_slug": "qwen3-5-35b-a3b",
           "aa_name": "Qwen3.5 35B A3B (Reasoning)",
@@ -7582,12 +7561,11 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 57.92,
+        "tokens_per_second": 57.69,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -7600,13 +7578,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-397b-a17b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "0e66bae9-41f1-42fc-9276-ce8cb6f72919",
           "aa_slug": "qwen3-5-397b-a17b",
           "aa_name": "Qwen3.5 397B A17B (Reasoning)",
@@ -7847,7 +7825,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -7861,7 +7838,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -7975,12 +7952,10 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
-        "prefix-completion",
-        "fine-tuning"
+        "prefix-completion"
       ],
       "sources": [
         "Bailian"
@@ -7988,7 +7963,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-flash-2026-02-23",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -8228,7 +8203,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -8242,7 +8216,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-plus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -8356,7 +8330,6 @@
         "prompt_type": "free-endpoint-default"
       },
       "features": [
-        "model-experience",
         "function-calling",
         "structured-outputs",
         "web-search",
@@ -8368,7 +8341,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-plus-2026-02-15",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -8525,7 +8498,6 @@
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search",
@@ -8537,7 +8509,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.5-plus-2026-04-20",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -8608,13 +8580,12 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 56.11,
+        "tokens_per_second": 56.23,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -8626,13 +8597,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-27b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "8c29d66d-bf98-4ea3-8572-5409353ecc66",
           "aa_slug": "qwen3-6-27b",
           "aa_name": "Qwen3.6 27B (Reasoning)",
@@ -8704,13 +8675,12 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 94.69,
+        "tokens_per_second": 96.06,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -8722,13 +8692,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-35b-a3b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "8665ca00-c687-44c7-875c-22618cb31c4f",
           "aa_slug": "qwen3-6-35b-a3b",
           "aa_name": "Qwen3.6 35B A3B (Reasoning)",
@@ -8911,7 +8881,6 @@
         "batch",
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -8922,7 +8891,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -9018,11 +8987,9 @@
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
-        "web-search",
-        "fine-tuning"
+        "web-search"
       ],
       "sources": [
         "Bailian"
@@ -9030,7 +8997,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-flash-2026-04-16",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -9204,7 +9171,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 55.91,
+        "tokens_per_second": 56.25,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -9212,7 +9179,6 @@
         "batch",
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -9224,13 +9190,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-plus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "f371ad68-6947-4767-a78f-1f6c81f96b93",
           "aa_slug": "qwen3-6-plus",
           "aa_name": "Qwen3.6 Plus",
@@ -9327,11 +9293,9 @@
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
-        "web-search",
-        "fine-tuning"
+        "web-search"
       ],
       "sources": [
         "Bailian"
@@ -9339,7 +9303,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.6-plus-2026-04-02",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -9603,7 +9567,6 @@
         "batch",
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -9614,7 +9577,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -9793,7 +9756,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -9804,7 +9766,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-flash-2026-07-15",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -9924,7 +9886,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 195.24,
+        "tokens_per_second": 194.73,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -9932,7 +9894,6 @@
         "batch",
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search",
         "structured-outputs"
@@ -9944,13 +9905,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-max",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "69534bed-2ffd-4235-832b-e20a810333ab",
           "aa_slug": "qwen3-7-max",
           "aa_name": "Qwen3.7 Max",
@@ -10028,7 +9989,6 @@
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search"
       ],
@@ -10038,7 +9998,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-max-2026-05-17",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -10130,7 +10090,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search"
       ],
@@ -10140,7 +10099,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-max-2026-05-20",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -10239,7 +10198,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search"
       ],
@@ -10249,7 +10207,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-max-2026-06-08",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -10326,7 +10284,6 @@
       },
       "features": [
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search"
       ],
@@ -10336,7 +10293,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-max-preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -10524,7 +10481,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 57.03,
+        "tokens_per_second": 56.64,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -10532,7 +10489,6 @@
         "batch",
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search",
         "structured-outputs"
@@ -10544,13 +10500,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-plus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "a87fce42-eea3-4e45-a96d-fe057814f371",
           "aa_slug": "qwen3-7-plus",
           "aa_name": "Qwen3.7 Plus",
@@ -10690,7 +10646,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "web-search",
         "structured-outputs"
@@ -10701,7 +10656,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.7-plus-2026-05-26",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -10793,14 +10748,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 41.66,
+        "tokens_per_second": 39.75,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -10812,13 +10766,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.8-2.4t-a95b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "8df710d3-9dae-4498-9b4e-9818238e6f31",
           "aa_slug": "qwen3-8-2-4t-a95b",
           "aa_name": "Qwen3.8 2.4T A95B",
@@ -10911,14 +10865,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 64.44,
+        "tokens_per_second": 60.99,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -10930,13 +10883,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.8-27b",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "b01dee41-c62b-48ed-8d16-984adc405e5c",
           "aa_slug": "qwen3-8-27b",
           "aa_name": "Qwen3.8 27B (Xhigh)",
@@ -11063,7 +11016,6 @@
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search",
@@ -11076,13 +11028,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.8-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
           "aa_slug": "qwen3-8-flash-next",
           "aa_name": "Qwen3.8-Flash-Next",
@@ -11204,14 +11156,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 41.39,
+        "tokens_per_second": 40.46,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search",
@@ -11224,13 +11175,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.8-max",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "b112af07-3bd5-4647-b09f-b23204361bb2",
           "aa_slug": "qwen3-8-max",
           "aa_name": "Qwen3.8 Max (0902)",
@@ -11322,14 +11273,13 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 41.39,
+        "tokens_per_second": 40.46,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
       "features": [
         "cache",
         "function-calling",
-        "model-experience",
         "prefix-completion",
         "structured-outputs",
         "web-search"
@@ -11341,13 +11291,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen3.8-max-0902",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "b112af07-3bd5-4647-b09f-b23204361bb2",
           "aa_slug": "qwen3-8-max",
           "aa_name": "Qwen3.8 Max (0902)",
@@ -11474,7 +11424,7 @@
         "version": 5
       },
       "speed": {
-        "tokens_per_second": 87.86,
+        "tokens_per_second": 94.24,
         "scope": "AA 跨供应商中位数，非百炼实测速率",
         "prompt_type": "free-endpoint-default"
       },
@@ -11493,13 +11443,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "qwen4-max",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
           "aa_slug": "qwen4-max",
           "aa_name": "Qwen4 Max",
@@ -11584,7 +11534,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "siliconflow/deepseek-r1-0528",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -11669,7 +11619,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "siliconflow/deepseek-v3-0324",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -11754,7 +11704,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "siliconflow/deepseek-v3.1-terminus",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -11839,7 +11789,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "siliconflow/deepseek-v3.2",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -11933,8 +11883,102 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "stepfun/step-3.7-flash",
+          "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
+        },
+        "benchmark": null
+      },
+      "missing_reasons": {
+        "capability": "尚未匹配到对应的 Artificial Analysis 测评模型。",
+        "coding": "尚未匹配到对应的 Artificial Analysis 测评模型。",
+        "agentic": "尚未匹配到对应的 Artificial Analysis 测评模型。",
+        "speed": "尚未匹配到对应的 Artificial Analysis 测速模型。"
+      },
+      "evidence_coverage": 0.3333333333333333
+    },
+    {
+      "code": "stepfun/step-5",
+      "name": "stepfun/step-5",
+      "context_k": 1048.576,
+      "pricing": {
+        "beijing": {
+          "input": 7.0,
+          "output": 20.0
+        },
+        "raw": [
+          {
+            "prices": [
+              {
+                "type": "input_token",
+                "price": "7",
+                "price_unit": "每百万tokens",
+                "price_name": "输入",
+                "time_band": null
+              },
+              {
+                "type": "output_token",
+                "price": "20",
+                "price_unit": "每百万tokens",
+                "price_name": "输出",
+                "time_band": null
+              },
+              {
+                "type": "input_token_cache",
+                "price": "0.7",
+                "price_unit": "每百万tokens",
+                "price_name": "输入（缓存命中）",
+                "time_band": null
+              }
+            ],
+            "range_name": "Default"
+          }
+        ],
+        "input_tokens_basis": 10000,
+        "quotes": [
+          {
+            "mode": "standard",
+            "time_band": "standard",
+            "input": 7.0,
+            "output": 20.0
+          }
+        ],
+        "status": "complete",
+        "comparison": {
+          "mode": "standard",
+          "time_band": "standard",
+          "input_range": "Default"
+        }
+      },
+      "release_date": "2026-11-26",
+      "release_date_source": "Bailian",
+      "catalog_published_at": "2026-11-26 10:17:41",
+      "scores": {
+        "capability": null,
+        "coding": null,
+        "agentic": null,
+        "comparable_scale": false,
+        "version": null
+      },
+      "speed": {
+        "tokens_per_second": null,
+        "scope": "AA 跨供应商中位数，非百炼实测速率",
+        "prompt_type": "free-endpoint-default"
+      },
+      "features": [
+        "function-calling",
+        "structured-outputs",
+        "prefix-completion",
+        "cache"
+      ],
+      "sources": [
+        "Bailian"
+      ],
+      "provenance": {
+        "catalog": {
+          "url": "https://help.aliyun.com/zh/model-studio/list-models",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
+          "model_id": "stepfun/step-5",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": null
@@ -12027,7 +12071,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "stepfun/step-5-preview",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12109,7 +12153,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "tongyi-intent-detect-v3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12201,7 +12245,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "tongyi-xiaomi-analysis-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12293,7 +12337,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "tongyi-xiaomi-analysis-pro",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12386,7 +12430,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "unisound/unisound-u2",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12479,7 +12523,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-r1",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12573,7 +12617,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-v3",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12666,7 +12710,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-v4-pro",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12759,7 +12803,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-v4-pro-0813",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12852,7 +12896,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-v4.1-flash",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -12945,7 +12989,7 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "vanchin/deepseek-v4.1-flash-1017",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
@@ -13039,13 +13083,13 @@
       "provenance": {
         "catalog": {
           "url": "https://help.aliyun.com/zh/model-studio/list-models",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "model_id": "xiaomi/mimo-v2.6-pro-ultraspeed",
           "endpoint": "https://dashscope.aliyuncs.com/api/v1/models"
         },
         "benchmark": {
           "url": "https://artificialanalysis.ai/data-api/docs",
-          "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+          "fetched_at": "2026-12-01T08:34:56.960419+00:00",
           "aa_id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
           "aa_slug": "mimo-v2-6-pro",
           "aa_name": "MiMo-V2.6-Pro",

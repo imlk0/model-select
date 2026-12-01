@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-30T00:26:12.192798+00:00",
+  "fetched_at": "2026-12-01T08:34:56.960419+00:00",
   "pages": [
     {
       "code": null,
       "message": null,
       "success": true,
       "output": {
-        "total": 109,
+        "total": 110,
         "page_no": 1,
         "page_size": 100,
         "models": [
@@ -135,7 +135,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search",
@@ -328,7 +327,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2026-12-14 00:00:00"
+            }
           },
           {
             "model": "qwen3.8-max-0902",
@@ -337,7 +338,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -420,7 +420,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search",
@@ -533,7 +532,6 @@
               "batch",
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search",
               "structured-outputs"
@@ -713,7 +711,6 @@
               "batch",
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search",
               "structured-outputs"
@@ -822,7 +819,6 @@
               "batch",
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -1069,7 +1065,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -1233,7 +1228,6 @@
               "batch",
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -1398,7 +1392,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search"
             ],
@@ -1480,7 +1473,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search",
               "structured-outputs"
@@ -1603,7 +1595,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search"
             ],
@@ -1676,7 +1667,6 @@
               "batch",
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -1840,7 +1830,6 @@
             "description": "Qwen3.7系列中Max模型的早期版本，仅支持思考模式，开放纯文本模型能力供体验。Qwen3.7是面向智能体时代的新一代旗舰模型，主要更新点包含Coding、Agent能力的大幅提升。本版本为2026年5月17日快照。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search"
             ],
@@ -1897,11 +1886,9 @@
             "description": "Qwen3.6原生视觉语言系列Flash模型，模型效果相较3.5-Flash显著提升。本模型重点提升agentic coding能力（在多项代码智能体基准上大幅超越前代）、数学推理和代码推理能力；视觉方面在空间智能能力上显著增强，物体定位与目标检测提升尤为突出。该版本为2026年4月16日快照。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
-              "web-search",
-              "fine-tuning"
+              "web-search"
             ],
             "prices": [
               {
@@ -1979,7 +1966,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -2057,7 +2043,6 @@
             "description": "Qwen3.6系列35B-A3B原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。模型效果相较3.5-35B-A3B显著提升了agentic coding能力、数学推理和代码推理能力、空间智能能力、物体定位与目标检测能力。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -2118,7 +2103,6 @@
             "description": "Qwen3.7系列中规模最大、综合能力最强的Max模型预览版，仅支持思考模式，开放纯文本模型能力供体验。主要优化面向用户的通用对话场景，例如知识问答、指令跟随、创意写作等。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "web-search"
             ],
@@ -2174,7 +2158,6 @@
             "name": "Qwen3.5-Flash",
             "description": "Qwen3.5原生视觉语言系列Flash模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。模型效果在纯文本与多模态方面相较3系列均实现飞跃式进步；响应速度快，兼具推理速度和性能。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -2401,7 +2384,6 @@
             "name": "Qwen3.5-Plus",
             "description": "Qwen3.5原生视觉语言系列Plus模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。在多项任务评测中，3.5系列均展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果在纯文本与多模态方面相较3系列均实现飞跃式进步。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -2631,7 +2613,6 @@
             "description": "Qwen3.5原生视觉语言系列Plus模型，相较于2月15日快照，本模型在Agentic coding能力上大幅提升；推理速度显著提升；知识、推理与长上下文能力保持较高水准，满足复杂Agent任务的需求，适合应用于编码智能体、生产工作流和高吞吐场景。该版本为2026年4月20日快照。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search",
@@ -2774,7 +2755,6 @@
             "name": "Qwen3.5-Plus-2026-02-15",
             "description": "Qwen3.5原生视觉语言系列Plus模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。在多项任务评测中，3.5系列均展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果在纯文本与多模态方面相较3系列均实现飞跃式进步。该版本为2026年2月15日快照。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -2875,12 +2855,10 @@
             "name": "Qwen3.5-Flash-2026-02-23",
             "description": "Qwen3.5原生视觉语言系列Flash模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。模型效果在纯文本与多模态方面相较3系列均实现飞跃式进步；响应速度快，兼具推理速度和性能。该版本为2026年2月23日快照。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
-              "prefix-completion",
-              "fine-tuning"
+              "prefix-completion"
             ],
             "prices": [
               {
@@ -2975,7 +2953,6 @@
             "name": "Qwen3.5-397B-A17B",
             "description": "Qwen3.5系列397B-A17B原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。在语言理解、逻辑推理、代码生成、智能体任务、图像理解、视频理解、图形用户界面（GUI）等多种任务中，均展现出与当前顶尖前沿模型相媲美的卓越性能。具备强大的代码生成与智能体能力，对于各类智能体场景具有良好的泛化性。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -3057,7 +3034,6 @@
             "name": "Qwen3.5-35B-A3B",
             "description": "Qwen3.5系列35B-A3B原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。该模型的综合表现接近于Qwen3.5-27B。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -3137,12 +3113,10 @@
             "name": "Qwen3.5-27B",
             "description": "Qwen3.5系列27B原生视觉语言Dense模型，融合了线性注意力机制；响应速度快，兼具推理速度和性能。该模型的综合能力接近于Qwen3.5-122B-A10B。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
-              "prefix-completion",
-              "fine-tuning"
+              "prefix-completion"
             ],
             "prices": [
               {
@@ -3218,7 +3192,6 @@
             "name": "Qwen3.5-122B-A10B",
             "description": "Qwen3.5系列122B-A10B原生视觉语言模型，基于混合架构设计，融合了线性注意力机制与稀疏混合专家模型，实现了更高的推理效率。该模型的综合表现仅次于Qwen3.5-397B-A17B，文本能力显著优于Qwen3-235B-2507，视觉能力优于Qwen3-VL-235B。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -3298,7 +3271,6 @@
             "name": "Qwen-Plus",
             "description": "Qwen3系列Plus模型，实现思考模式和非思考模式的有效融合，可在对话中切换模式。推理能力显著超过QwQ、通用能力显著超过Qwen2.5-Plus，达到同规模业界SOTA水平。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -3732,7 +3704,6 @@
             "name": "Qwen-Max",
             "description": "千问2.5系列千亿级别超大规模语言模型，支持中文、英文等不同语言输入。随着模型的升级，qwen-max将滚动更新升级。如果希望使用固定版本，请使用历史快照版本。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -3812,7 +3783,6 @@
             "name": "Qwen-Flash",
             "description": "Qwen3系列Flash模型，实现思考模式和非思考模式的有效融合，可在对话中切换模式。复杂推理类任务性能优秀，指令遵循、文本理解等能力显著提高。支持1M上下文长度，按照上下文长度进行阶梯计费。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -4233,7 +4203,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs",
               "web-search"
             ],
@@ -4319,7 +4288,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "web-search",
               "structured-outputs"
             ],
@@ -4384,7 +4352,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "web-search",
               "structured-outputs"
             ],
@@ -4468,7 +4435,6 @@
             "name": "Qwen3-Coder-Flash",
             "description": "基于Qwen3的代码生成模型，继承Qwen3-Coder-Plus的coding agent能力，支持多轮工具交互，重点优化仓库级别理解能力并增加工具调用稳定性。",
             "features": [
-              "model-experience",
               "function-calling",
               "cache"
             ],
@@ -4765,9 +4731,7 @@
             "model": "qwen-mt-plus",
             "name": "Qwen-MT-Plus",
             "description": "基于Qwen3全面升级的旗舰级翻译大模型，支持92个语种互译，模型性能和翻译效果全面升级，并提供更稳定的术语定制、格式还原度、领域提示能力，让译文更精准、自然。",
-            "features": [
-              "model-experience"
-            ],
+            "features": [],
             "prices": [
               {
                 "prices": [
@@ -4818,9 +4782,7 @@
             "model": "qwen-mt-flash",
             "name": "Qwen-MT-Flash",
             "description": "基于Qwen3全面升级的轻量级文本翻译大模型，支持92个语种互译，模型性能和翻译效果全面升级，并提供更稳定的术语定制、格式还原度、领域提示能力，让译文更精准、自然。",
-            "features": [
-              "model-experience"
-            ],
+            "features": [],
             "prices": [
               {
                 "prices": [
@@ -4940,7 +4902,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs",
               "web-search"
             ],
@@ -4966,6 +4927,27 @@
                     "price": "1.3",
                     "price_unit": "每百万tokens",
                     "price_name": "输入（缓存命中）",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_5m",
+                    "price": "13",
+                    "price_unit": "每百万tokens",
+                    "price_name": "5分钟显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_1h",
+                    "price": "26",
+                    "price_unit": "每百万tokens",
+                    "price_name": "1小时显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_read",
+                    "price": "1.3",
+                    "price_unit": "每百万tokens",
+                    "price_name": "显式缓存命中",
                     "time_band": "standard"
                   }
                 ],
@@ -5007,7 +4989,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -5075,7 +5056,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs",
               "web-search",
               "prefix-completion"
@@ -5157,8 +5137,7 @@
             "description": "kimi-k2.6是Kimi最新最智能的模型，具备更强更稳的长程代码编写能力，指令遵循和自我纠错能力显著提升，同时支持文本、图片与视频输入，思考与非思考模式，对话与Agent任务。",
             "features": [
               "cache",
-              "function-calling",
-              "model-experience"
+              "function-calling"
             ],
             "prices": [
               {
@@ -5236,7 +5215,6 @@
             "name": "Kimi-K2.5",
             "description": "kimi-k2.5是月之暗面迄今发布最全能的模型，原生多模态架构设计，同时支持视觉与文本输入、思考与非思考模式、对话与Agent任务。",
             "features": [
-              "model-experience",
               "function-calling",
               "cache"
             ],
@@ -5317,11 +5295,9 @@
             "description": "Qwen3.6原生视觉语言系列Plus模型，展现出与当前顶尖前沿模型相媲美的卓越性能，模型效果相较3.5系列显著提升。模型在Agentic coding、前端编程、Vibe coding等代码能力、多模态万物识别、OCR、物体定位等能力上显著增强。该版本为2026年4月2日快照。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
-              "web-search",
-              "fine-tuning"
+              "web-search"
             ],
             "prices": [
               {
@@ -5399,7 +5375,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs"
             ],
             "prices": [
@@ -5463,7 +5438,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs"
             ],
             "prices": [
@@ -5527,7 +5501,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs"
             ],
             "prices": [
@@ -5643,7 +5616,6 @@
             "name": "GLM-5",
             "description": "GLM-5是面向Coding与Agent场景的新一代大模型，在复杂系统工程与长程任务中达到开源 SOTA，真实编程体验逼近 Claude Opus 级别；基于 744B 新基座、异步强化学习与稀疏注意力，实现从“写代码”到“写工程”的全面升级。",
             "features": [
-              "model-experience",
               "function-calling",
               "cache"
             ],
@@ -5725,70 +5697,6 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
-          },
-          {
-            "model": "ZHIPU/GLM-5.3",
-            "name": "ZHIPU/GLM-5.3",
-            "description": "GLM-5.3是智谱迄今编程能力最强的模型，在内部自建体感评测中较GLM-5.2提升50%；网络安全能力：在白盒代码审查与漏洞发现等安全任务中，GLM-5.3的表现持平Mythos 5，展现出面向网络安全防御场景的强大潜力。",
-            "features": [
-              "function-calling",
-              "structured-outputs",
-              "prefix-completion",
-              "cache"
-            ],
-            "prices": [
-              {
-                "prices": [
-                  {
-                    "type": "input_token",
-                    "price": "8",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入",
-                    "time_band": null
-                  },
-                  {
-                    "type": "output_token",
-                    "price": "28",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输出",
-                    "time_band": null
-                  },
-                  {
-                    "type": "input_token_cache",
-                    "price": "2",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入（缓存命中）",
-                    "time_band": null
-                  }
-                ],
-                "range_name": "Default"
-              }
-            ],
-            "provider": "zhipu-ai",
-            "capabilities": [
-              "Reasoning",
-              "TG"
-            ],
-            "published_time": "2026-08-17 16:16:47",
-            "inference_metadata": {
-              "response_modality": [
-                "Text"
-              ],
-              "request_modality": [
-                "Text"
-              ]
-            },
-            "model_info": {
-              "context_window": 1000000,
-              "max_input_tokens": 1048576,
-              "max_output_tokens": 131072,
-              "max_reasoning_tokens": 131072,
-              "reasoning_max_input_tokens": 1048576,
-              "reasoning_max_output_tokens": 131072
-            },
-            "equivalent_snapshot": null,
-            "inference_provider": "zhipu-ai",
             "inference_offline_info": null
           },
           {
@@ -5923,140 +5831,6 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null
-          },
-          {
-            "model": "ZHIPU/GLM-5.3-FlashX",
-            "name": "ZHIPU/GLM-5.3-FlashX",
-            "description": "GLM-5.3-FlashX ，推理速度达 200 tokens/s，提供更快、更流畅的模型体验。",
-            "features": [
-              "function-calling",
-              "structured-outputs",
-              "prefix-completion",
-              "cache"
-            ],
-            "prices": [
-              {
-                "prices": [
-                  {
-                    "type": "input_token",
-                    "price": "2",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入",
-                    "time_band": null
-                  },
-                  {
-                    "type": "output_token",
-                    "price": "7",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输出",
-                    "time_band": null
-                  },
-                  {
-                    "type": "input_token_cache",
-                    "price": "0.57",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入（缓存命中）",
-                    "time_band": null
-                  }
-                ],
-                "range_name": "Default"
-              }
-            ],
-            "provider": "zhipu-ai",
-            "capabilities": [
-              "TG",
-              "VU",
-              "Reasoning"
-            ],
-            "published_time": "2026-09-20 14:20:54",
-            "inference_metadata": {
-              "response_modality": [
-                "Text"
-              ],
-              "request_modality": [
-                "Text",
-                "Image",
-                "Video"
-              ]
-            },
-            "model_info": {
-              "context_window": 1048576,
-              "max_input_tokens": 1048576,
-              "max_output_tokens": 131072,
-              "max_reasoning_tokens": 131072,
-              "reasoning_max_input_tokens": 1048576,
-              "reasoning_max_output_tokens": 131072
-            },
-            "equivalent_snapshot": null,
-            "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
-          },
-          {
-            "model": "ZHIPU/GLM-5.3-Flash",
-            "name": "ZHIPU/GLM-5.3-Flash",
-            "description": "GLM-5.3-Flash 是 GLM-5 系列首个原生多模态模型，以极致低成本架构实现超越 GLM-5.2 的更强智能。采用 320B 总参 / 18B 激活的稀疏+线性注意力混合架构，注意力计算量与 KV 缓存分别降低 3.01 倍和 4.44 倍。视觉能力原生融入 Coding 循环，可主动观察界面、渲染结果与交互反馈，跨代码、浏览器与图形界面协同完成任务。同时拓展至 Office、金融研究及专业文档场景，能自主拆解目标、调用工具并优化输出，交付 PPTX、PDF、DOCX、XLSX 等高质量成品。",
-            "features": [
-              "function-calling",
-              "structured-outputs",
-              "prefix-completion",
-              "cache"
-            ],
-            "prices": [
-              {
-                "prices": [
-                  {
-                    "type": "input_token",
-                    "price": "0.8",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入",
-                    "time_band": null
-                  },
-                  {
-                    "type": "output_token",
-                    "price": "2.8",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输出",
-                    "time_band": null
-                  },
-                  {
-                    "type": "input_token_cache",
-                    "price": "0.23",
-                    "price_unit": "每百万tokens",
-                    "price_name": "输入（缓存命中）",
-                    "time_band": null
-                  }
-                ],
-                "range_name": "Default"
-              }
-            ],
-            "provider": "zhipu-ai",
-            "capabilities": [
-              "TG",
-              "VU",
-              "Reasoning"
-            ],
-            "published_time": "2026-08-29 16:28:18",
-            "inference_metadata": {
-              "response_modality": [
-                "Text"
-              ],
-              "request_modality": [
-                "Text",
-                "Image",
-                "Video"
-              ]
-            },
-            "model_info": {
-              "context_window": 1000000,
-              "max_input_tokens": 1048576,
-              "max_output_tokens": 131072,
-              "max_reasoning_tokens": 131072,
-              "reasoning_max_input_tokens": 1048576,
-              "reasoning_max_output_tokens": 131072
-            },
-            "equivalent_snapshot": null,
-            "inference_provider": "zhipu-ai",
             "inference_offline_info": null
           },
           {
@@ -6405,7 +6179,6 @@
             "name": "Qwen3-Coder-Flash-2025-07-28",
             "description": "基于Qwen3的代码生成模型，继承Qwen3-Coder-Plus的coding agent能力，支持多轮工具交互，重点优化仓库级别理解能力并增加工具调用稳定性。本版本为2025年7月28日快照。",
             "features": [
-              "model-experience",
               "function-calling"
             ],
             "prices": [
@@ -6515,9 +6288,7 @@
             "model": "qwen-mt-lite",
             "name": "Qwen-MT-Lite",
             "description": "基于Qwen3全面升级的基础级文本翻译大模型，支持32个语种互译，模型性能和翻译效果全面升级，并提供更稳定的术语定制、格式还原度、领域提示能力，让译文更精准、自然。",
-            "features": [
-              "model-experience"
-            ],
+            "features": [],
             "prices": [
               {
                 "prices": [
@@ -6569,7 +6340,6 @@
             "name": "Qwen-Flash-Character",
             "description": "千问系列多语言角色扮演模型，本模型是动态更新版本，模型更新会提前通知，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，支持个性化角色的深度还原。",
             "features": [
-              "model-experience",
               "cache",
               "web-search",
               "structured-outputs"
@@ -6632,7 +6402,6 @@
             "name": "Qwen-Flash-2025-07-28",
             "description": "Qwen3系列Flash模型，实现思考模式和非思考模式的有效融合，可在对话中切换模式。复杂推理类任务性能优秀，指令遵循、文本理解等能力显著提高。支持1M上下文长度，按照上下文长度进行阶梯计费。本版本为2025年7月28日快照。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -6850,7 +6619,6 @@
             "name": "Qwen-Plus-Latest",
             "description": "千问系列能力均衡的模型，推理效果和速度介于千问-Max和千问-Turbo之间，适合中等复杂任务。本模型是动态更新版本，模型更新不会提前通知。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -7073,7 +6841,6 @@
             "name": "Qwen-Plus-2025-12-01",
             "description": "本版本为2025年12月1日快照，相较7月28日快照在推理能力上有提升；智能体能力、多轮工具调用能力进一步增强；主观创作类任务表现更优。支持1M上下文长度，按照上下文长度进行阶梯计费。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -7211,7 +6978,6 @@
             "name": "Qwen-Plus-2025-07-14",
             "description": "Qwen3系列Plus模型，实现思考模式和非思考模式的有效融合，可在对话中切换模式。此版本为2025年7月14日快照模型，相较上个版本在非thinking模式下中英文能力均有大幅提升，工具调用能力专项增强。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "web-search",
@@ -7283,7 +7049,6 @@
             "name": "Qwen-Plus-2025-04-28",
             "description": "Qwen3系列Plus模型，实现思考模式和非思考模式的有效融合，可在对话中切换模式。推理能力显著超过QwQ、通用能力显著超过Qwen2.5-Plus，达到同规模业界SOTA水平。此版本为2025年4月28日快照模型。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "prefix-completion"
@@ -7354,7 +7119,6 @@
             "name": "Qwen-Plus-2025-01-25",
             "description": "千问系列能力均衡的模型，推理效果和速度介于千问-Max和千问-Turbo之间，适合中等复杂任务。相对于通义千问-Plus-2025-0112版本，整体中英文能力都有综合能力升级，中英文code能力、逻辑能力、多语言能力显著提升，回复风格面向人类偏好进行大幅调整，尤其是数学、逻辑推理、知识问答等客观类query，模型回复详实程度和格式清晰度明显改善，创作类专项、json格式遵循专项、角色扮演专项能力均定向提升，预计维护至下一个快照上线前一个月。",
             "features": [
-              "model-experience",
               "function-calling",
               "structured-outputs",
               "prefix-completion"
@@ -7663,9 +7427,7 @@
             "model": "deepseek-r1-distill-qwen-1.5b",
             "name": "DeepSeek-R1-Distill-Qwen-1.5B",
             "description": "DeepSeek-R1-Distill-Qwen-1.5B是一个基于Qwen2.5-Math-1.5B的蒸馏大型语言模型，使用了 DeepSeek R1 的输出。",
-            "features": [
-              "model-experience"
-            ],
+            "features": [],
             "prices": [],
             "provider": "deepseek",
             "capabilities": [
@@ -7747,9 +7509,7 @@
             "model": "qwen-long",
             "name": "Qwen-Long",
             "description": "Qwen-Long是在通义千问针对超长上下文处理场景的大语言模型，支持中文、英文等不同语言输入，支持最长1000万tokens(约1500万字或1.5万页文档)的超长上下文对话。配合同步上线的文档服务，可支持文本文件（ TXT、DOCX、PDF、XLSX、EPUB、MOBI、MD、CSV）和图片文件（BMP、PNG、JPG/JPEG、GIF 以及PDF扫描件）的解析和对话。说明：通过HTTP直接提交请求，支持1M tokens长度，超过此长度建议通过文件方式提交。",
-            "features": [
-              "model-experience"
-            ],
+            "features": [],
             "prices": [
               {
                 "prices": [
@@ -8016,7 +7776,6 @@
             "name": "Qwen-Plus-Character",
             "description": "千问系列角色扮演模型，本模型是动态更新版本，模型更新会提前通知，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，支持个性化角色的深度还原。",
             "features": [
-              "model-experience",
               "web-search",
               "cache",
               "structured-outputs"
@@ -8086,6 +7845,73 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "stepfun/step-5",
+            "name": "stepfun/step-5",
+            "description": "Step 5 是 StepFun 面向真实任务的新一代旗舰基模，重点覆盖编程与专业知识工作。模型原生支持文本、图片和视频输入，提供 1M tokens 上下文窗口，适合需要处理大量信息、调用工具，并持续推进到交付结果的任务。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "prefix-completion",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "7",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "20",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "0.7",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "stepfun",
+            "capabilities": [
+              "TG",
+              "Reasoning",
+              "VU"
+            ],
+            "published_time": "2026-11-26 10:17:41",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1048576,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 65536,
+              "max_reasoning_tokens": 65536,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 65536
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "stepfun",
             "inference_offline_info": null
           },
           {
@@ -8413,13 +8239,79 @@
             "inference_offline_info": null
           },
           {
+            "model": "ZHIPU/GLM-5.3-FlashX",
+            "name": "ZHIPU/GLM-5.3-FlashX",
+            "description": "GLM-5.3-FlashX ，推理速度达 200 tokens/s，提供更快、更流畅的模型体验。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "prefix-completion",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "7",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "0.57",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "zhipu-ai",
+            "capabilities": [
+              "TG",
+              "VU",
+              "Reasoning"
+            ],
+            "published_time": "2026-09-20 14:20:54",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1048576,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 131072,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 131072
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "zhipu-ai",
+            "inference_offline_info": null
+          },
+          {
             "model": "glm-5.3-prime",
             "name": "GLM-5.3-Prime",
             "description": "GLM-5.3-Prime 是 GLM-5.3 的高速版本，编程与智能体能力全面进阶，达开源模型 SOTA 水平，内部编程基准较上代提升 50%，可端到端交付生产级成果。涌现网络安全能力，漏洞发现基准 CyberGym 创当前最佳。支持 1M 上下文、128K 输出与三档深度思考，胜任长程复杂任务。",
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "structured-outputs"
             ],
             "prices": [
@@ -8474,6 +8366,73 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "ZHIPU/GLM-5.3-Flash",
+            "name": "ZHIPU/GLM-5.3-Flash",
+            "description": "GLM-5.3-Flash 是 GLM-5 系列首个原生多模态模型，以极致低成本架构实现超越 GLM-5.2 的更强智能。采用 320B 总参 / 18B 激活的稀疏+线性注意力混合架构，注意力计算量与 KV 缓存分别降低 3.01 倍和 4.44 倍。视觉能力原生融入 Coding 循环，可主动观察界面、渲染结果与交互反馈，跨代码、浏览器与图形界面协同完成任务。同时拓展至 Office、金融研究及专业文档场景，能自主拆解目标、调用工具并优化输出，交付 PPTX、PDF、DOCX、XLSX 等高质量成品。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "prefix-completion",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "0.8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "2.8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "0.23",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "zhipu-ai",
+            "capabilities": [
+              "TG",
+              "VU",
+              "Reasoning"
+            ],
+            "published_time": "2026-08-29 16:28:18",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1000000,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 131072,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 131072
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "zhipu-ai",
             "inference_offline_info": null
           },
           {
@@ -8546,7 +8505,6 @@
             "features": [
               "cache",
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -8620,6 +8578,70 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "ZHIPU/GLM-5.3",
+            "name": "ZHIPU/GLM-5.3",
+            "description": "GLM-5.3是智谱迄今编程能力最强的模型，在内部自建体感评测中较GLM-5.2提升50%；网络安全能力：在白盒代码审查与漏洞发现等安全任务中，GLM-5.3的表现持平Mythos 5，展现出面向网络安全防御场景的强大潜力。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "prefix-completion",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "28",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "zhipu-ai",
+            "capabilities": [
+              "Reasoning",
+              "TG"
+            ],
+            "published_time": "2026-08-17 16:16:47",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text"
+              ]
+            },
+            "model_info": {
+              "context_window": 1000000,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 131072,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 131072
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "zhipu-ai",
             "inference_offline_info": null
           },
           {
@@ -8970,14 +8992,26 @@
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
             "inference_offline_info": null
-          },
+          }
+        ]
+      },
+      "request_id": "c286a071-306a-9812-80a9-b602764b368a"
+    },
+    {
+      "code": null,
+      "message": null,
+      "success": true,
+      "output": {
+        "total": 110,
+        "page_no": 2,
+        "page_size": 100,
+        "models": [
           {
             "model": "qwen3.6-27b",
             "name": "Qwen3.6-27B",
             "description": "Qwen3.6系列27B原生视觉语言Dense模型，模型效果相较3.5-27B重点提升了Agentic coding能力、模型STEM与推理能力进一步增强；视觉模态方面在空间智能、物体定位与检测能力上显著增强，视频理解、文档OCR及视觉Agent能力稳步提升。",
             "features": [
               "function-calling",
-              "model-experience",
               "prefix-completion",
               "structured-outputs",
               "web-search"
@@ -9031,26 +9065,12 @@
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": null
-          }
-        ]
-      },
-      "request_id": "bce6db73-5122-93f0-9118-ab0d61655c1a"
-    },
-    {
-      "code": null,
-      "message": null,
-      "success": true,
-      "output": {
-        "total": 109,
-        "page_no": 2,
-        "page_size": 100,
-        "models": [
+          },
           {
             "model": "qwen-flash-character-2026-02-26",
             "name": "Qwen-Flash-Character-2026-02-26",
             "description": "千问系列多语言角色扮演模型，适合拟人化的角色扮演，同时优化了限定人设指令遵循、话题推进、倾听共情等能力，支持个性化角色的深度还原。本版本为2026年2月26日快照。",
             "features": [
-              "model-experience",
               "cache"
             ],
             "prices": [
@@ -9553,7 +9573,6 @@
             "name": "MiniMax-M2.5",
             "description": "MiniMax-M2.5是MiniMax推出的旗舰级开源大模型，经过数十万个真实复杂环境中的大规模强化学习训练，M2.5 在编程、工具调用和搜索、办公等生产力场景都达到或者刷新了行业的 SOTA。",
             "features": [
-              "model-experience",
               "function-calling",
               "cache"
             ],
@@ -9613,7 +9632,7 @@
           }
         ]
       },
-      "request_id": "e05f9dd1-5404-9496-91d7-ebd56b37a171"
+      "request_id": "692c2cf6-721b-903a-aaef-c37bd64bfd19"
     }
   ]
 }
