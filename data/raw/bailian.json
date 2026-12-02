@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-01T08:34:56.960419+00:00",
+  "fetched_at": "2026-12-02T15:10:21.292092+00:00",
   "pages": [
     {
       "code": null,
       "message": null,
       "success": true,
       "output": {
-        "total": 110,
+        "total": 111,
         "page_no": 1,
         "page_size": 100,
         "models": [
@@ -7915,6 +7915,73 @@
             "inference_offline_info": null
           },
           {
+            "model": "ZHIPU/GLM-5.4",
+            "name": "ZHIPU/GLM-5.4",
+            "description": "GLM-5.4 是智谱首款采用 Loop Transformer 架构的旗舰模型，新增视觉理解能力，并将编程拓展到视频制作、游戏开发、3D 建模和机械设计。我们把这一方向称为“泛 Coding”。在支持工具调用的环境中，开发者可以给出分镜、参考图或设计要求，让模型编写代码、调用专业软件，并根据运行结果继续修改作品。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "prefix-completion",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "28",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "zhipu-ai",
+            "capabilities": [
+              "TG",
+              "VU",
+              "Reasoning"
+            ],
+            "published_time": "2026-12-02 12:58:35",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1048576,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 131072,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 131072
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "zhipu-ai",
+            "inference_offline_info": null
+          },
+          {
             "model": "Xing/Xing4.1-Preview",
             "name": "Xing/Xing4.1-Preview",
             "description": "让大模型从“会回答”升级为“会做事”的任务执行者。总参数 285B，单次激活 17B，基于全国产昇腾算力生态训练，是面向政企知识库、文档处理与数据分析等复杂任务场景深度优化的 Preview 档大模型。原生支持 1M 超长上下文，可高效处理长程 Agent 任务，支持多步骤规划、工具调用与复杂推理链路执行，保障长会话上下文下任务逻辑连贯、执行稳定。",
@@ -8937,7 +9004,20 @@
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
             "inference_offline_info": null
-          },
+          }
+        ]
+      },
+      "request_id": "cccf927f-5353-94f4-b905-1009480dfe3b"
+    },
+    {
+      "code": null,
+      "message": null,
+      "success": true,
+      "output": {
+        "total": 111,
+        "page_no": 2,
+        "page_size": 100,
+        "models": [
           {
             "model": "siliconflow/deepseek-r1-0528",
             "name": "SiliconFlow DeepSeek-R1-0528",
@@ -8992,20 +9072,7 @@
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
             "inference_offline_info": null
-          }
-        ]
-      },
-      "request_id": "c286a071-306a-9812-80a9-b602764b368a"
-    },
-    {
-      "code": null,
-      "message": null,
-      "success": true,
-      "output": {
-        "total": 110,
-        "page_no": 2,
-        "page_size": 100,
-        "models": [
+          },
           {
             "model": "qwen3.6-27b",
             "name": "Qwen3.6-27B",
@@ -9632,7 +9699,7 @@
           }
         ]
       },
-      "request_id": "692c2cf6-721b-903a-aaef-c37bd64bfd19"
+      "request_id": "92252a74-0fea-9340-9cb7-da901fdc9760"
     }
   ]
 }
