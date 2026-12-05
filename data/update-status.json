@@ -1,19 +1,19 @@
 {
   "status": "updated",
-  "attempted_at": "2026-12-03T19:38:18.063549+00:00",
+  "attempted_at": "2026-12-05T01:03:33.589102+00:00",
   "execution": "github-actions",
-  "run_url": "https://github.com/imlk0/model-select/actions/runs/47187141193",
+  "run_url": "https://github.com/imlk0/model-select/actions/runs/47458758592",
   "reason": "Published dynamic provider catalog",
-  "models": 111,
+  "models": 114,
   "missing_references": [],
-  "benchmark_matches": 35,
+  "benchmark_matches": 37,
   "aa_status": "success",
   "aa_error": null,
   "catalog_endpoint": "https://dashscope.aliyuncs.com/api/v1/models",
   "field_counts": {
-    "capability": 13,
+    "capability": 15,
     "coding": 0,
     "agentic": 0
   },
-  "speed_count": 29
+  "speed_count": 31
 }

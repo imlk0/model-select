@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-03T19:38:12.731457+00:00",
+  "fetched_at": "2026-12-05T01:03:29.743697+00:00",
   "pages": [
     {
       "code": null,
       "message": null,
       "success": true,
       "output": {
-        "total": 111,
+        "total": 114,
         "page_no": 1,
         "page_size": 100,
         "models": [
@@ -125,6 +125,123 @@
               "reasoning_max_output_tokens": 262144
             },
             "equivalent_snapshot": null,
+            "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "qwen4-35b-a3b",
+            "name": "Qwen4-35B-A3B",
+            "description": "Qwen4-35B-A3B 是通义千问最新旗舰系列的开源版本，2026 年 12 月发布。采用稀疏 MoE 架构，总参数 350 亿，每步激活约 30亿，支持 100 万 Token 上下文。",
+            "features": [
+              "cache",
+              "function-calling",
+              "prefix-completion",
+              "structured-outputs",
+              "web-search"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "0.4",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "2.4",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "0.02",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_batch",
+                    "price": "0.2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（Batch File）",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "output_token_batch",
+                    "price": "1.2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出（Batch File）",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_5m",
+                    "price": "0.5",
+                    "price_unit": "每百万tokens",
+                    "price_name": "5分钟显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_1h",
+                    "price": "0.8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "1小时显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_read",
+                    "price": "0.02",
+                    "price_unit": "每百万tokens",
+                    "price_name": "显式缓存命中",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_batch_chat",
+                    "price": "0.4",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（Batch Chat)",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "output_token_batch_chat",
+                    "price": "2.4",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出（Batch Chat)",
+                    "time_band": "standard"
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "qwen",
+            "capabilities": [
+              "TG",
+              "Reasoning",
+              "VU"
+            ],
+            "published_time": "2026-12-04 10:00:00",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1000000,
+              "max_input_tokens": 991808,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 262144,
+              "reasoning_max_input_tokens": 983616,
+              "reasoning_max_output_tokens": 262144
+            },
+            "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": null
           },
@@ -2377,7 +2494,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen3.5-plus",
@@ -2946,7 +3065,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen3.5-397b-a17b",
@@ -3106,7 +3227,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen3.5-27b",
@@ -3185,7 +3308,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen3.5-122b-a10b",
@@ -3264,7 +3389,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-plus",
@@ -3697,7 +3824,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-max",
@@ -3776,7 +3905,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-flash",
@@ -4020,7 +4151,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "deepseek-v4.1-flash-1017",
@@ -4623,7 +4756,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-deep-research-2025-12-15",
@@ -5287,7 +5422,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen3.6-plus-2026-04-02",
@@ -5365,6 +5502,72 @@
               "reasoning_max_output_tokens": 65536
             },
             "equivalent_snapshot": null,
+            "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "glm-5.4",
+            "name": "GLM-5.4",
+            "description": "GLM-5.4 是智谱新一代旗舰大语言模型，首次采用 Loop Transformer 循环计算架构，以约 750B 参数实现 2–3T 级智能水平。主线补齐视觉理解，支持文本、图像输入，文本输出，开启“泛 Coding”时代，编程能力延伸至视频制作、游戏开发与 3D 建模等场景。支持 1M 上下文与 128K 输出，胜任长程复杂任务。",
+            "features": [
+              "cache",
+              "function-calling",
+              "prefix-completion",
+              "structured-outputs"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "8",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "28",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": "standard"
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "zhipu-ai",
+            "capabilities": [
+              "TG",
+              "Reasoning",
+              "VU"
+            ],
+            "published_time": "2026-12-04 19:00:00",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image"
+              ]
+            },
+            "model_info": {
+              "context_window": 1048576,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": 131072,
+              "max_reasoning_tokens": 131072,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": 131072
+            },
+            "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": null
           },
@@ -5697,7 +5900,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "kimi/kimi-k3.1-pro-highspeed",
@@ -6282,7 +6487,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-mt-lite",
@@ -6490,7 +6697,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "tongyi-xiaomi-analysis-pro",
@@ -6834,7 +7043,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-plus-2025-12-01",
@@ -6971,7 +7182,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-plus-2025-07-14",
@@ -7042,7 +7255,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-plus-2025-04-28",
@@ -7112,7 +7327,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-plus-2025-01-25",
@@ -7167,7 +7384,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "vanchin/deepseek-v4.1-flash-1017",
@@ -7452,7 +7671,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "tongyi-intent-detect-v3",
@@ -7568,7 +7789,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           },
           {
             "model": "qwen-doc-turbo",
@@ -7845,6 +8068,72 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
+            "inference_offline_info": null
+          },
+          {
+            "model": "MiniMax/MiniMax-M4",
+            "name": "MiniMax/MiniMax-M4",
+            "description": "MiniMax M4，拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。在大部分我们能观测的任务上，包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4都站在了国内模型和开源模型的智能前沿。",
+            "features": [
+              "function-calling",
+              "structured-outputs",
+              "cache"
+            ],
+            "prices": [
+              {
+                "prices": [
+                  {
+                    "type": "input_token",
+                    "price": "5",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入",
+                    "time_band": null
+                  },
+                  {
+                    "type": "output_token",
+                    "price": "20",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输出",
+                    "time_band": null
+                  },
+                  {
+                    "type": "input_token_cache",
+                    "price": "0.3",
+                    "price_unit": "每百万tokens",
+                    "price_name": "输入（缓存命中）",
+                    "time_band": null
+                  }
+                ],
+                "range_name": "Default"
+              }
+            ],
+            "provider": "mini-max",
+            "capabilities": [
+              "TG",
+              "VU",
+              "Reasoning"
+            ],
+            "published_time": "2026-12-04 10:18:46",
+            "inference_metadata": {
+              "response_modality": [
+                "Text"
+              ],
+              "request_modality": [
+                "Text",
+                "Image",
+                "Video"
+              ]
+            },
+            "model_info": {
+              "context_window": 1048576,
+              "max_input_tokens": 1048576,
+              "max_output_tokens": null,
+              "max_reasoning_tokens": null,
+              "reasoning_max_input_tokens": 1048576,
+              "reasoning_max_output_tokens": null
+            },
+            "equivalent_snapshot": null,
+            "inference_provider": "mini-max",
             "inference_offline_info": null
           },
           {
@@ -8840,7 +9129,20 @@
             "equivalent_snapshot": null,
             "inference_provider": "stepfun",
             "inference_offline_info": null
-          },
+          }
+        ]
+      },
+      "request_id": "ca594171-5cb3-9104-8ccc-1ac7cc72c886"
+    },
+    {
+      "code": null,
+      "message": null,
+      "success": true,
+      "output": {
+        "total": 114,
+        "page_no": 2,
+        "page_size": 100,
+        "models": [
           {
             "model": "siliconflow/deepseek-v3.2",
             "name": "SiliconFlow DeepSeek-V3.2",
@@ -9004,20 +9306,7 @@
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
             "inference_offline_info": null
-          }
-        ]
-      },
-      "request_id": "ca211666-d5e1-9e2f-9322-f2605db12596"
-    },
-    {
-      "code": null,
-      "message": null,
-      "success": true,
-      "output": {
-        "total": 111,
-        "page_no": 2,
-        "page_size": 100,
-        "models": [
+          },
           {
             "model": "siliconflow/deepseek-r1-0528",
             "name": "SiliconFlow DeepSeek-R1-0528",
@@ -9695,11 +9984,13 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": {
+              "offline_time": "2027-03-01 10:00:00"
+            }
           }
         ]
       },
-      "request_id": "d974d952-8774-96b2-b9c6-44ea72f1a3b2"
+      "request_id": "5d4b37d9-15a5-9320-88f8-7cb5fb8d360a"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:38:12.731457+00:00",
+  "updated_at": "2026-12-05T01:03:29.743697+00:00",
   "region": "华北2（北京）",
   "schema_version": 2,
   "standard_task": {
@@ -14,12 +14,12 @@
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
         "qwen4-max",
+        "glm-5.4",
         "qwen3.8-max",
         "qwen3.8-max-0902",
         "deepseek-v4.1-flash-1017",
         "glm-5.3",
-        "glm-5.3-prime",
-        "xiaomi/mimo-v2.6-pro-ultraspeed"
+        "glm-5.3-prime"
       ],
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
@@ -39,12 +39,12 @@
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
         "qwen4-max",
+        "glm-5.4",
         "qwen3.8-max",
         "qwen3.8-max-0902",
         "deepseek-v4.1-flash-1017",
         "glm-5.3",
-        "glm-5.3-prime",
-        "xiaomi/mimo-v2.6-pro-ultraspeed"
+        "glm-5.3-prime"
       ],
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
@@ -68,8 +68,7 @@
         "glm-5.3-prime",
         "xiaomi/mimo-v2.6-pro-ultraspeed",
         "qwen3.8-flash",
-        "deepseek-v4-pro",
-        "deepseek-v4-pro-0813"
+        "qwen4-35b-a3b"
       ],
       "best": "qwen3.8-max",
       "selection_method": "nearest-reference",
@@ -87,10 +86,9 @@
       "positioning": "轻量任务与 Subagent",
       "candidates": [
         "deepseek-v4.1-flash-1017",
-        "glm-5.3",
-        "glm-5.3-prime",
         "xiaomi/mimo-v2.6-pro-ultraspeed",
         "qwen3.8-flash",
+        "qwen4-35b-a3b",
         "deepseek-v4-pro",
         "deepseek-v4-pro-0813",
         "qwen3.8-27b"
@@ -115,12 +113,12 @@
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
         "qwen4-max",
+        "glm-5.4",
         "qwen3.8-max",
         "qwen3.8-max-0902",
         "deepseek-v4.1-flash-1017",
         "glm-5.3",
-        "glm-5.3-prime",
-        "xiaomi/mimo-v2.6-pro-ultraspeed"
+        "glm-5.3-prime"
       ],
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
@@ -140,12 +138,12 @@
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
         "qwen4-max",
+        "glm-5.4",
         "qwen3.8-max",
         "qwen3.8-max-0902",
         "deepseek-v4.1-flash-1017",
         "glm-5.3",
-        "glm-5.3-prime",
-        "xiaomi/mimo-v2.6-pro-ultraspeed"
+        "glm-5.3-prime"
       ],
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
@@ -162,9 +160,8 @@
     "terra": {
       "positioning": "日常开发，兼顾成本",
       "candidates": [
-        "kimi-k3.1-pro",
-        "kimi-k3.1-pro-prime",
         "qwen4-max",
+        "glm-5.4",
         "qwen3.8-max",
         "qwen3.8-max-0902",
         "deepseek-v4.1-flash-1017",
@@ -172,7 +169,7 @@
         "glm-5.3-prime",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
       ],
-      "best": "kimi-k3.1-pro",
+      "best": "qwen4-max",
       "selection_method": "nearest-reference",
       "reference": {
         "aa_id": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -188,10 +185,9 @@
       "positioning": "轻量任务与快速响应",
       "candidates": [
         "deepseek-v4.1-flash-1017",
-        "glm-5.3",
-        "glm-5.3-prime",
         "xiaomi/mimo-v2.6-pro-ultraspeed",
         "qwen3.8-flash",
+        "qwen4-35b-a3b",
         "deepseek-v4-pro",
         "deepseek-v4-pro-0813",
         "qwen3.8-27b"
