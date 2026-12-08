@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T00:21:59.308190+00:00",
+  "fetched_at": "2026-12-08T06:07:55.069121+00:00",
   "pages": [
     {
       "code": null,
@@ -5136,21 +5136,42 @@
                     "price": "20",
                     "price_unit": "每百万tokens",
                     "price_name": "输入",
-                    "time_band": null
+                    "time_band": "standard"
                   },
                   {
                     "type": "output_token",
                     "price": "100",
                     "price_unit": "每百万tokens",
                     "price_name": "输出",
-                    "time_band": null
+                    "time_band": "standard"
                   },
                   {
                     "type": "input_token_cache",
                     "price": "2",
                     "price_unit": "每百万tokens",
                     "price_name": "输入（缓存命中）",
-                    "time_band": null
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_5m",
+                    "price": "20",
+                    "price_unit": "每百万tokens",
+                    "price_name": "5分钟显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_creation_1h",
+                    "price": "40",
+                    "price_unit": "每百万tokens",
+                    "price_name": "1小时显式缓存创建",
+                    "time_band": "standard"
+                  },
+                  {
+                    "type": "input_token_cache_read",
+                    "price": "2",
+                    "price_unit": "每百万tokens",
+                    "price_name": "显式缓存命中",
+                    "time_band": "standard"
                   }
                 ],
                 "range_name": "Default"
@@ -9132,7 +9153,7 @@
           }
         ]
       },
-      "request_id": "4fe681cf-5437-9795-b64c-64169df8736a"
+      "request_id": "2d3344e8-09cd-9b93-b525-4b176d0ff4d0"
     },
     {
       "code": null,
@@ -9990,7 +10011,7 @@
           }
         ]
       },
-      "request_id": "25a4c8ab-fc17-9787-b11a-87d80e392de6"
+      "request_id": "3f8e07db-23bd-920f-b094-0e9e990611ae"
     }
   ]
 }
