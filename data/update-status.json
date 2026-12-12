@@ -1,8 +1,8 @@
 {
   "status": "updated",
-  "attempted_at": "2026-12-11T09:17:09.047014+00:00",
+  "attempted_at": "2026-12-12T09:44:28.059649+00:00",
   "execution": "github-actions",
-  "run_url": "https://github.com/imlk0/model-select/actions/runs/48752591723",
+  "run_url": "https://github.com/imlk0/model-select/actions/runs/48959305506",
   "reason": "Published dynamic provider catalog",
   "models": 115,
   "missing_references": [],

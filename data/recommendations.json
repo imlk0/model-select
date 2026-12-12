@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:17:05.796650+00:00",
+  "updated_at": "2026-12-12T09:44:24.422826+00:00",
   "region": "华北2（北京）",
   "schema_version": 2,
   "standard_task": {
@@ -123,12 +123,12 @@
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
       "reference": {
-        "aa_id": "8cec011f-c959-4726-8668-2ee2409a6bca",
-        "slug": "gpt-6-2-astra-medium",
-        "name": "GPT-6.2 Astra (Medium)",
-        "release_date": "2026-11-17",
+        "aa_id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+        "slug": "gpt-6-3-astra-medium",
+        "name": "GPT-6.3 Astra (Medium)",
+        "release_date": "2026-12-11",
         "score": 57.0,
-        "url": "https://artificialanalysis.ai/models/gpt-6-2-astra-medium"
+        "url": "https://artificialanalysis.ai/models/gpt-6-3-astra-medium"
       },
       "empty_reason": null
     },
