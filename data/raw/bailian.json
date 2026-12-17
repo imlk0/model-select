@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T00:18:11.125169+00:00",
+  "fetched_at": "2026-12-17T22:14:01.448689+00:00",
   "pages": [
     {
       "code": null,
@@ -126,7 +126,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen4-35b-a3b",
@@ -243,7 +245,9 @@
             },
             "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.8-max",
@@ -354,7 +358,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "decision-model",
@@ -400,7 +406,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.8-max-0902",
@@ -482,7 +490,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.8-flash",
@@ -593,7 +603,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-plus",
@@ -772,7 +784,9 @@
             },
             "equivalent_snapshot": "qwen3.7-plus-2026-05-26",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-max",
@@ -880,7 +894,9 @@
             },
             "equivalent_snapshot": "qwen3.7-max-2026-05-20",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-flash",
@@ -1127,7 +1143,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-flash-2026-07-15",
@@ -1289,7 +1307,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-plus",
@@ -1454,7 +1474,9 @@
             },
             "equivalent_snapshot": "qwen3.6-plus-2026-04-02",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-max-2026-06-08",
@@ -1535,7 +1557,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-plus-2026-05-26",
@@ -1657,7 +1681,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-max-2026-05-20",
@@ -1728,7 +1754,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-flash",
@@ -1893,7 +1921,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-max-2026-05-17",
@@ -1949,7 +1979,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-flash-2026-04-16",
@@ -2028,7 +2060,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.8-2.4t-a95b",
@@ -2106,7 +2140,9 @@
             },
             "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-35b-a3b",
@@ -2166,7 +2202,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.7-max-preview",
@@ -2222,7 +2260,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-flash",
@@ -2450,7 +2490,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-plus",
@@ -2678,7 +2720,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-01-19 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-plus-2026-04-20",
@@ -2821,7 +2865,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-01-19 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-plus-2026-02-15",
@@ -2921,7 +2967,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-01-19 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-flash-2026-02-23",
@@ -3021,7 +3069,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-397b-a17b",
@@ -3102,7 +3152,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-01-19 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-35b-a3b",
@@ -3183,7 +3235,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-27b",
@@ -3264,7 +3318,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.5-122b-a10b",
@@ -3345,7 +3401,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus",
@@ -3780,7 +3838,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-max",
@@ -3861,7 +3921,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-flash",
@@ -4107,7 +4169,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4.1-flash-1214",
@@ -4195,7 +4259,9 @@
             },
             "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4.1-flash-1017",
@@ -4282,7 +4348,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4.1-flash",
@@ -4369,7 +4437,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4-pro-0813",
@@ -4454,7 +4524,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4-pro",
@@ -4518,7 +4590,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-v4-flash-0731",
@@ -4603,7 +4677,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3-coder-flash",
@@ -4800,7 +4876,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-deep-research-2025-12-15",
@@ -4851,7 +4929,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-deep-research",
@@ -4902,7 +4982,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-mt-plus",
@@ -4953,7 +5035,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-mt-flash",
@@ -5004,7 +5088,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k3.1-pro-prime",
@@ -5070,7 +5156,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k3.1-pro",
@@ -5157,7 +5245,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k3",
@@ -5245,7 +5335,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k2.7-code",
@@ -5327,7 +5419,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k2.6",
@@ -5406,7 +5500,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi-k2.5",
@@ -5487,7 +5583,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-plus-2026-04-02",
@@ -5566,7 +5664,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5.4",
@@ -5632,7 +5732,9 @@
             },
             "equivalent_snapshot": "",
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5.3",
@@ -5695,7 +5797,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5.2",
@@ -5758,7 +5862,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5.1",
@@ -5875,7 +5981,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5",
@@ -5965,7 +6073,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k3.1-pro-highspeed",
@@ -6032,7 +6142,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k3.1-pro",
@@ -6099,7 +6211,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k3",
@@ -6166,7 +6280,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k2.7-code-highspeed",
@@ -6235,7 +6351,9 @@
             "inference_provider": "moonshot-ai",
             "inference_offline_info": {
               "offline_time": "2026-12-31 23:59:59"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k2.8-preview",
@@ -6302,7 +6420,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k2.7-code",
@@ -6371,7 +6491,9 @@
             "inference_provider": "moonshot-ai",
             "inference_offline_info": {
               "offline_time": "2026-12-31 23:59:59"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "kimi/kimi-k2.6",
@@ -6440,7 +6562,9 @@
             "inference_provider": "moonshot-ai",
             "inference_offline_info": {
               "offline_time": "2026-12-31 23:59:59"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3-coder-flash-2025-07-28",
@@ -6552,7 +6676,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-mt-lite",
@@ -6603,7 +6729,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-flash-character",
@@ -6665,7 +6793,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-flash-2025-07-28",
@@ -6762,7 +6892,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "tongyi-xiaomi-analysis-pro",
@@ -6823,7 +6955,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "tongyi-xiaomi-analysis-flash",
@@ -6884,7 +7018,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-latest",
@@ -7108,7 +7244,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-2025-12-01",
@@ -7247,7 +7385,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-2025-07-14",
@@ -7320,7 +7460,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-2025-04-28",
@@ -7392,7 +7534,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-2025-01-25",
@@ -7449,7 +7593,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v4.1-flash-1214",
@@ -7514,7 +7660,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v4.1-flash-1017",
@@ -7579,7 +7727,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v4.1-flash",
@@ -7644,7 +7794,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v4-pro-0813",
@@ -7706,7 +7858,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v4-pro",
@@ -7768,7 +7922,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "deepseek-r1-distill-qwen-1.5b",
@@ -7801,7 +7957,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "tongyi-intent-detect-v3",
@@ -7852,7 +8010,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-long",
@@ -7919,7 +8079,9 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-doc-turbo",
@@ -7994,7 +8156,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-v3",
@@ -8057,7 +8221,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "vanchin/deepseek-r1",
@@ -8120,7 +8286,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "vanchin",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-plus-character",
@@ -8196,7 +8364,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "antdigital/ling-3.2-air",
@@ -8261,7 +8431,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "antdigital",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M4",
@@ -8327,7 +8499,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "stepfun/step-5",
@@ -8394,7 +8568,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "stepfun",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.4",
@@ -8461,7 +8637,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "Xing/Xing4.1-Preview",
@@ -8523,7 +8701,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "xing",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "antdigital/Ling-3.1-flash",
@@ -8586,7 +8766,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "antdigital",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M3.1-Flash",
@@ -8651,7 +8833,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "xiaomi/mimo-v2.6-pro-ultraspeed",
@@ -8718,7 +8902,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "xiaomi",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "stepfun/step-5-preview",
@@ -8785,7 +8971,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "stepfun",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.3-FlashX",
@@ -8852,7 +9040,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "glm-5.3-prime",
@@ -8915,7 +9105,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.3-Flash",
@@ -8982,7 +9174,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "unisound/unisound-u2",
@@ -9045,7 +9239,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "unisound",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.8-27b",
@@ -9127,7 +9323,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.3",
@@ -9191,11 +9389,13 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           }
         ]
       },
-      "request_id": "abdbc2db-cf8f-9562-8f2f-01c3fa28f2aa"
+      "request_id": "521ca08f-ca13-9433-8b75-adb8e7e335d9"
     },
     {
       "code": null,
@@ -9268,7 +9468,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "stepfun/step-3.7-flash",
@@ -9334,7 +9536,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "stepfun",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "siliconflow/deepseek-v3.2",
@@ -9389,7 +9593,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "siliconflow/deepseek-v3.1-terminus",
@@ -9444,7 +9650,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "siliconflow/deepseek-v3-0324",
@@ -9498,7 +9706,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "siliconflow/deepseek-r1-0528",
@@ -9553,7 +9763,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "siliconflow",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen3.6-27b",
@@ -9613,7 +9825,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "qwen-flash-character-2026-02-26",
@@ -9673,7 +9887,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "aliyun-bailian",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.2",
@@ -9737,7 +9953,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5.1",
@@ -9800,7 +10018,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "ZHIPU/GLM-5",
@@ -9864,7 +10084,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "zhipu-ai",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M3",
@@ -9929,7 +10151,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M2.7",
@@ -9991,7 +10215,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M2.5",
@@ -10053,7 +10279,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax/MiniMax-M2.1",
@@ -10115,7 +10343,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "mini-max",
-            "inference_offline_info": null
+            "inference_offline_info": null,
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           },
           {
             "model": "MiniMax-M2.5",
@@ -10179,11 +10409,13 @@
             "inference_provider": "aliyun-bailian",
             "inference_offline_info": {
               "offline_time": "2027-03-01 10:00:00"
-            }
+            },
+            "deploy_offline_info": null,
+            "ft_offline_info": null
           }
         ]
       },
-      "request_id": "3ab0e98e-456e-9abf-b444-2a53f788377a"
+      "request_id": "9e4505f1-e548-900c-9cd2-8b53981b5565"
     }
   ]
 }
