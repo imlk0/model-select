@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:45:15.124211+00:00",
+  "updated_at": "2026-12-22T00:46:59.497133+00:00",
   "region": "华北2（北京）",
   "schema_version": 2,
   "standard_task": {
@@ -47,35 +47,36 @@
       "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
       "reference": {
-        "aa_id": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-        "slug": "claude-opus-5-5-medium",
-        "name": "Claude Opus 5.5 (Medium, Default Fallback)",
-        "release_date": "2026-09-22",
-        "score": 45.0,
-        "url": "https://artificialanalysis.ai/models/claude-opus-5-5-medium"
+        "aa_id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+        "slug": "claude-opus-5-6-medium",
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "release_date": "2026-12-21",
+        "score": 59.0,
+        "url": "https://artificialanalysis.ai/models/claude-opus-5-6-medium"
       },
       "empty_reason": null
     },
     "sonnet": {
       "positioning": "日常开发与主力任务",
       "candidates": [
+        "kimi-k3.1-pro",
+        "kimi-k3.1-pro-prime",
         "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
-        "xiaomi/mimo-v2.6-pro-ultraspeed",
-        "qwen4-35b-a3b"
+        "xiaomi/mimo-v2.6-pro-ultraspeed"
       ],
-      "best": "qwen4-max",
+      "best": "kimi-k3.1-pro",
       "selection_method": "nearest-reference",
       "reference": {
-        "aa_id": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
-        "slug": "claude-sonnet-5-5-medium",
-        "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
-        "release_date": "2026-09-28",
-        "score": 28.0,
-        "url": "https://artificialanalysis.ai/models/claude-sonnet-5-5-medium"
+        "aa_id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+        "slug": "claude-sonnet-5-6-medium",
+        "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+        "release_date": "2026-12-21",
+        "score": 49.0,
+        "url": "https://artificialanalysis.ai/models/claude-sonnet-5-6-medium"
       },
       "empty_reason": null
     },
