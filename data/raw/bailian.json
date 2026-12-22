@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:46:59.497133+00:00",
+  "fetched_at": "2026-12-22T23:16:46.456158+00:00",
   "pages": [
     {
       "code": null,
@@ -9396,7 +9396,7 @@
           }
         ]
       },
-      "request_id": "342770ec-01da-915a-905a-6c4e439890f2"
+      "request_id": "e43af425-ba3d-9b6e-a6fb-b86effb3655e"
     },
     {
       "code": null,
@@ -9480,8 +9480,7 @@
             "features": [
               "function-calling",
               "structured-outputs",
-              "cache",
-              "batch"
+              "cache"
             ],
             "prices": [
               {
@@ -10416,7 +10415,7 @@
           }
         ]
       },
-      "request_id": "85325488-c054-912d-ba9a-1d2fc4b45567"
+      "request_id": "1fcc21f6-e4f1-9211-9a7a-c553e767de34"
     }
   ]
 }
