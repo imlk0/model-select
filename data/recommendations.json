@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:12:42.347244+00:00",
+  "updated_at": "2026-12-24T23:03:45.536801+00:00",
   "region": "华北2（北京）",
   "schema_version": 2,
   "standard_task": {
@@ -13,9 +13,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -37,9 +37,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -61,9 +61,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -83,15 +83,15 @@
     "haiku": {
       "positioning": "轻量任务与 Subagent",
       "candidates": [
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed",
         "qwen4-35b-a3b"
       ],
-      "best": "qwen4-max",
+      "best": "deepseek-v4.1-flash",
       "selection_method": "nearest-reference",
       "reference": {
         "aa_id": "af26fff4-8120-41be-a5f0-86aaea023f20",
@@ -110,9 +110,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -134,9 +134,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -158,9 +158,9 @@
       "candidates": [
         "kimi-k3.1-pro",
         "kimi-k3.1-pro-prime",
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed"
@@ -180,15 +180,15 @@
     "luna": {
       "positioning": "轻量任务与快速响应",
       "candidates": [
-        "qwen4-max",
         "deepseek-v4.1-flash",
         "deepseek-v4.1-flash-1214",
+        "qwen4-max",
         "glm-5.4",
         "deepseek-v4.1-flash-1017",
         "xiaomi/mimo-v2.6-pro-ultraspeed",
         "qwen4-35b-a3b"
       ],
-      "best": "qwen4-max",
+      "best": "deepseek-v4.1-flash",
       "selection_method": "nearest-reference",
       "reference": {
         "aa_id": "36667da0-9222-4967-adbb-f7efa15ad213",
