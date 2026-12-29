@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T22:26:46.850243+00:00",
+  "fetched_at": "2026-12-29T01:58:36.675155+00:00",
   "pages": [
     {
       "code": null,
@@ -6421,7 +6421,9 @@
             },
             "equivalent_snapshot": null,
             "inference_provider": "moonshot-ai",
-            "inference_offline_info": null,
+            "inference_offline_info": {
+              "offline_time": "2026-12-31 23:59:59"
+            },
             "deploy_offline_info": null,
             "ft_offline_info": null
           },
@@ -9396,7 +9398,7 @@
           }
         ]
       },
-      "request_id": "c05b3379-31cf-9659-977f-c22aae90b0af"
+      "request_id": "e43781db-4907-91d7-983d-133f29d4a738"
     },
     {
       "code": null,
@@ -10415,7 +10417,7 @@
           }
         ]
       },
-      "request_id": "84a156b0-fdaf-9868-95e4-73bf9c67fd93"
+      "request_id": "d701d147-8e17-9635-9247-90ea0438dd8b"
     }
   ]
 }
